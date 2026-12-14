@@ -2,7 +2,7 @@
 
 git add .
 
-git commit -m "actualizar"
+git commit -m "actualizacion"
 
 git push
 

@@ -8,22 +8,24 @@
 - [Atajos de Teclado](#atajos-de-teclado)
   - [Windows](#windows)
   - [Chrome](#Chrome)
+  - [Power toys](#power-toys)
 - [VS code](#visual-Studio-Code)
   - [Comandos](#Comandos)
   - [Extensiones](#Extensiones-interesantes)
 - [Ejecutar cualquier script desde el arranque](#ejecutar-cualquier-script-desde-el-arranque)
 - [Encender el portatil remotamente](#Encender-el-portatil-remotamente)
 - [Raspberry Pi](#Raspberry-Pi)
-- [Significado de Siglas/Acronimos y sus definiciones](#Significado-de-Siglas/Acronimos-y-sus-definiciones)
+- [Significado de Siglas/Acronimos y sus definiciones](#Significado-de-Siglas/Acronimos-y-sus-definiciones)`
 - [Automatizar whatsapp con python](#automatizar-whatsapp-con-python)
 - [Docker](#Docker)
 - [WSL](#WSL)
+- [Power toys](#power-toys)
 
 ---
 
 ## Atajos de Teclado
 
-### Windows
+  ### Windows
 
 - `Win + D`                       → minimizar todas las ventanas (Mostrar escritorio)
 - `Alt + Tab`                     → Cambiar ventana
@@ -31,17 +33,9 @@
 - `win + p`                       → configuracion pantallas
 - `alt + f4` o `ctrl + alt + f4`  → Cerrar aplicacion actual
 - `Win + Shift + S`               → Captura de pantalla
-- `Win + D`                       → minimizar todas las ventanas (Mostrar escritorio)
-- `Alt + Tab`                     → Cambiar ventana
-- `win + m`                       → minimiza todas las ventanas
-- `win + p`                       → configuracion pantallas
-- `alt + f4` o `ctrl + alt + f4`  → Cerrar aplicacion actual
-- `Win + Shift + S`               → Captura de pantalla
 
-### Chrome
+  ### Chrome
 
-- `ctrl + t`   → Abrir nueva ventana
-- `ctrl + w`   → Cerrar ventana actual
 - `ctrl + t`   → Abrir nueva ventana
 - `ctrl + w`   → Cerrar ventana actual
 - `ctrl + tab` → saltar a ventana de la derecha
@@ -49,17 +43,22 @@
 - `ctrl + l` o `Alt + D` → Poner foco en la barra de busqueda
 - `boton central`   → cerrar ventana (poner raton sobre pestaña que se quiere cerrar)
 - `ctrl + <numero>` → ir a pestaña que se le indique
-- `shift + alt + b` → ocultar/mostrar marcadores
+
+  ### Power toys
+- `Alt gr + o` → OCR - copiar texto que no se puede copiar
+- `ctrl + 1` → lupa y pintar
+- `ctrl + 2` → pintar
+- `win + ctrl + T` → fijar pantalla
+    - `win + ctrl + -` → hacer mas translucida
+    - `win + ctrl + +` → hacer mas opaca
 
 ---
-
 
 ## Visual Studio Code
 
   ### Comandos
-  ### Comandos
 
-  - `ctrl + j`        → ocultar/mostrar consola
+  - `ctrl + j` o `ctrl + ñ`      → ocultar/mostrar consola
   - `shift + alt + a` → comentar/descomentar codigo de colpe (seleccionando texto)
   - Autoguardado
     - file > preferences > settings
@@ -70,7 +69,6 @@
   - `ctrl + p`         → Abrir buscador de archivos
   - `shift + alt + f`  → Formatear al codigo de fo
 
-  ### Extensiones-interesantes
   ### Extensiones-interesantes
 
   - Markdown Preview Enhanced
@@ -102,94 +100,94 @@
 
 ## Comandos Útiles
 
-### Git
+  ### Git
 
-##### Inicializar y Clonar Repositorios
+  #### Inicializar y Clonar Repositorios
 
-```sh
-git clone URL_REPO  # Clonar un repositorio remoto
-git clone URL_REPO nombre_directorio  # Clonar en un directorio específico
-```
+    ```sh
+    git clone URL_REPO  # Clonar un repositorio remoto
+    git clone URL_REPO nombre_directorio  # Clonar en un directorio específico
+    ```
 
-##### Estados y Cambios
+  #### Estados y Cambios
 
-```sh
-git status  # Ver estado de los archivos en el repositorio
-git add archivo  # Agregar archivo al staging area
-git add .  # Agregar TODOS los archivos al staging area
-git reset archivo  # Quitar archivo del staging sin borrar cambios
-git reset --hard  # Eliminar todos los cambios no confirmados
-git diff  # Ver diferencias entre archivos modificados y el último commit
-git diff --staged  # Ver diferencias entre el staging area y el último commit
-```
+    ```sh
+    git status  # Ver estado de los archivos en el repositorio
+    git add archivo  # Agregar archivo al staging area
+    git add .  # Agregar TODOS los archivos al staging area
+    git reset archivo  # Quitar archivo del staging sin borrar cambios
+    git reset --hard  # Eliminar todos los cambios no confirmados
+    git diff  # Ver diferencias entre archivos modificados y el último commit
+    git diff --staged  # Ver diferencias entre el staging area y el último commit
+    ```
 
-##### Commits
+  #### Commits
 
-```sh
-git commit -m "Mensaje"  # Guardar cambios con mensaje
-git commit --amend -m "Nuevo mensaje"  # Editar el último commit
-git commit -a -m "Mensaje"  # Hacer commit de todos los cambios rastreados
-```
+    ```sh
+    git commit -m "Mensaje"  # Guardar cambios con mensaje
+    git commit --amend -m "Nuevo mensaje"  # Editar el último commit
+    git commit -a -m "Mensaje"  # Hacer commit de todos los cambios rastreados
+    ```
 
-##### Ramas
+  #### Ramas
 
-```sh
-git branch  # Listar ramas
-git branch nueva_rama  # Crear nueva rama
-git checkout rama  # Cambiar de rama
-git checkout -b nueva_rama  # Crear y cambiar a una nueva rama
-git branch -d rama  # Eliminar rama (solo si no tiene cambios sin fusionar)
-git branch -D rama  # Forzar eliminación de rama
-```
+    ```sh
+    git branch  # Listar ramas
+    git branch nueva_rama  # Crear nueva rama
+    git checkout rama  # Cambiar de rama
+    git checkout -b nueva_rama  # Crear y cambiar a una nueva rama
+    git branch -d rama  # Eliminar rama (solo si no tiene cambios sin fusionar)
+    git branch -D rama  # Forzar eliminación de rama
+    ```
 
-##### Actualizar y Subir Cambios
+  #### Actualizar y Subir Cambios
 
-```sh
-git pull  # Obtener cambios del remoto y fusionarlos
-git pull --rebase  # Obtener cambios y rebasear
-git push  # Subir cambios al repositorio remoto
-git push -u origin rama  # Subir rama actual y establecer upstream
-```
+    ```sh
+    git pull  # Obtener cambios del remoto y fusionarlos
+    git pull --rebase  # Obtener cambios y rebasear
+    git push  # Subir cambios al repositorio remoto
+    git push -u origin rama  # Subir rama actual y establecer upstream
+    ```
 
-##### Fusionar y Rebasear
+  #### Fusionar y Rebasear
 
-```sh
-git merge rama  # Fusionar 'rama' con la actual
-git merge --no-ff rama  # Fusionar sin fast-forward
-git rebase rama  # Reaplicar commits sobre otra rama
-git rebase --abort  # Cancelar un rebase en curso
-git rebase --continue  # Continuar un rebase después de resolver conflictos
-```
+    ```sh
+    git merge rama  # Fusionar 'rama' con la actual
+    git merge --no-ff rama  # Fusionar sin fast-forward
+    git rebase rama  # Reaplicar commits sobre otra rama
+    git rebase --abort  # Cancelar un rebase en curso
+    git rebase --continue  # Continuar un rebase después de resolver conflictos
+    ```
 
-##### Revertir Cambios
+  #### Revertir Cambios
 
-```sh
-git checkout archivo  # Restaurar un archivo modificado al último commit
-git checkout -- .  # Restaurar todos los archivos modificados
-git reset HEAD archivo  # Quitar archivo del staging
-git reset --hard HEAD  # Deshacer todos los cambios locales
-git revert HASH  # Crear un commit que revierte un cambio específico
-```
+    ```sh
+      git checkout archivo  # Restaurar un archivo modificado al último commit
+      git checkout -- .  # Restaurar todos los archivos modificados
+      git reset HEAD archivo  # Quitar archivo del staging
+      git reset --hard HEAD  # Deshacer todos los cambios locales
+      git revert HASH  # Crear un commit que revierte un cambio específico
+    ```
 
-##### Historial
+  ##### Historial
 
-```sh
-git log  # Ver historial de commits
-git log --oneline  # Ver historial resumido
-git log --graph --decorate --oneline --all  # Ver historial con gráfico de ramas
-git show HASH  # Ver detalles de un commit específico
-```
+  ```sh
+  git log  # Ver historial de commits
+  git log --oneline  # Ver historial resumido
+  git log --graph --decorate --oneline --all  # Ver historial con gráfico de ramas
+  git show HASH  # Ver detalles de un commit específico
+  ```
 
-##### Combinar comandos
+  ##### Combinar comandos
 
-Usar `;`
-Usar `;`
-Ejemplo:
+  Usar `;`
+  Usar `;`
+  Ejemplo:
 
-```sh
-git add .; git commit -m "actualizacion cheat sheet"; git push #Add, commit y push todo en un comando
-git add .; git commit -m "actualizacion cheat sheet"; git push #Add, commit y push todo en un comando
-```
+  ```sh
+  git add .; git commit -m "actualizacion cheat sheet"; git push #Add, commit y push todo en un comando
+  git add .; git commit -m "actualizacion cheat sheet"; git push #Add, commit y push todo en un comando
+  ```
 
 #### `.gitignore`
 
@@ -202,11 +200,8 @@ Ignora absolutamente todo lo que esté listado en este archivo y evita que se su
   1. `Win + R`
   2. Escribir `shell:startup`
   3. Pegar en la carpeta que se abre el script
-  1. `Win + R`
-  2. Escribir `shell:startup`
-  3. Pegar en la carpeta que se abre el script
 
-  #### Para 
+  #### Para programas
   Python:
     - por hacer
 
@@ -222,14 +217,13 @@ Ignora absolutamente todo lo que esté listado en este archivo y evita que se su
 ## Encender el portatil remotamente
 
   Requisitos:
-  Requisitos:
-
+ 
   - wake on LAN disponible en el ordenador
   - Cable de red siempre conectado
   - Otro ordenador en casa siempre conectado (servidor local, raspberry, ordenador antiguo...)
 
   por hacer
-  por hacer
+  
 
 ---
 
@@ -248,9 +242,7 @@ Ignora absolutamente todo lo que esté listado en este archivo y evita que se su
   ### Configurar wifi
 
   ### Instalar docker en Raspberry pi
-  ### Instalar docker en Raspberry pi
 
-  ### Crear contenedor docker
   ### Crear contenedor docker
 
   ### Crear vpn con Raspberry
@@ -585,7 +577,8 @@ Ignora absolutamente todo lo que esté listado en este archivo y evita que se su
 ## WSL
   - apagar wsl desde cmd --> wsl --shutdown
   - cd ~ -> ir a directorio raiz
-
+  - `grep "^export " ~/.bashrc` → ver variables declaradas
+  - `echo 'export <nombre variable>="valor"' >> ~/.bashrc` → añadir variable a global
 ---
 
 ## Comandos TOP Windows (que nadie conoce)
@@ -671,3 +664,5 @@ Ignora absolutamente todo lo que esté listado en este archivo y evita que se su
 - `time /t` → Mostrar hora actual
 - `echo %date%` → Mostrar fecha en variable
 - `echo %time%` → Mostrar hora en variable
+
+

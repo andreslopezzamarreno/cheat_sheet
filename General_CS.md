@@ -2,7 +2,7 @@
 
 ---
 
-# Indice
+## Indice
   - [1. Crear cualquier web como app Windows](#1-crear-cualquier-web-como-app-windows)
   - [2. Enviar libro a ebook por correo](#2-enviar-libro-a-ebook-por-correo)
   - [3. Sacar @clave](#3-sacar-clave)
@@ -16,7 +16,7 @@
 
 ---
 
-##  1. Crear cualquier web como app Windows
+## 1. Crear cualquier web como app Windows
   1. Abrir Google Chrome
   2. Ir al sitio que quieras instalar como app
   3. Clic en los tres puntos del menú
@@ -26,17 +26,14 @@
 --- 
 
 ## 2. Enviar libro a ebook por correo
+
+### sumpunto slo para probar 
   - por hacer
   1. Ir a `⁝`
   2. abajo del todo habra un correo
   3. Enviar correo normal, no hace falta ni concepto ni nada
   4. adjuntar archivo y enviar
   5. esperar un par de minutos hasta que el libro salga en el menu del ebook
-
----
-
-## 3. Sacar @clave
-  - por hacer
 
 ---
 
@@ -108,3 +105,14 @@
   - Con el celo pegar el trozo de albal a la bombilla
   - Habra un led menos que ilumina pero dependiendo de la bombilla no se notará mucho
 
+
+## ANEXO A: Apps interesantes y descargadas
+  - power Toys
+  - bitwarden
+  - vs code
+  - android studio
+  - spotify
+  - cura
+  - notepad ++
+  - git
+  - logitech

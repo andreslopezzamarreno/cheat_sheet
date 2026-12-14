@@ -36,5 +36,3 @@
 
 ## Encontrar Mouse
     win + Ctrl (x2)
-
-    ADCSW5-804-test-atp-add-unit-test-for-mpm
